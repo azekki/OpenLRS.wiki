@@ -24,8 +24,10 @@ Technical details on how you want to implement it. The more sensible details you
 ## OpenLRS. 
 OpenLRS is a Java web application built with Spring Boot. OpenLRS manages configuration using Spring Profiles. 
 Before sending a proposal for any of proposed projects here, students must have .
-Build and Run OpenLRS locally, and
-make a small contribution.
+
+1 Build and Run OpenLRS locally and
+
+2 Make a small contribution.
 
 ###  OpenLRS themes.
 
