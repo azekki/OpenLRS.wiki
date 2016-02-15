@@ -53,6 +53,22 @@ Skills: Java, spring. HTML/CSS, JS
 Mentor : Sandeep
 
 
+
+### Notification System
+
+We need arobust notification system in the app, something that is entirely missing from the app.
+
+Skills: Java, AngularJS. Spring
+
+Mentor: Rodriguez
+
+### Chat Module for OpenLRS
+A chat module - suggested by @zekki seems a likely candidate for a new feature.
+
+Skills : Java, AngularJS, Spring.
+Mentor Zekki
+
+
 ## OpenDashboard.
 
 A web application that provides a framework for displaying visualizations and data views called "cards". Cards represent a single discrete visualization or data view but share an API and data model.
