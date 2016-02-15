@@ -19,7 +19,7 @@ Technical details on how you want to implement it. The more sensible details you
  Give us all the reasons for choosing you. Any past open source hacking is interesting us as well as your hacking and socializing skills.
 
  # Project Ideas
-### We need students to work on the following apps.
+### We need students to work on the following Project Ideas.
 
 ## OpenLRS. 
 OpenLRS is a Java web application built with Spring Boot. OpenLRS manages configuration using Spring Profiles. 
