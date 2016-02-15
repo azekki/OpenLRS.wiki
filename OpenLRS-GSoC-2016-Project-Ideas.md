@@ -66,6 +66,7 @@ Mentor: Rodriguez
 A chat module - suggested by @zekki seems a likely candidate for a new feature.
 
 Skills : Java, AngularJS, Spring.
+
 Mentor Zekki
 
 
